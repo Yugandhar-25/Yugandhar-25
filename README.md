@@ -28,13 +28,13 @@
 
 ## 👨‍💻 About Me
 
-- 🏢 Working as a **.NET Developer** at Accenture in Mumbai
+- 🏢 Working as a **Development Analyst** at Accenture in Mumbai
 - ☁️ **Microsoft Azure Certified** — AZ-900 (Fundamentals) + AZ-204 (Developer Associate)
 - 🔧 Specializing in **REST API development** with ASP.NET Core, SQL Server & Entity Framework Core
 - 📈 Delivered performance improvements on production APIs recognized by clients & stakeholders
 - 🌱 Currently deepening hands-on Azure skills — App Service, Service Bus, Key Vault, CI/CD pipelines
 - 🎓 B.E. Graduate from **A.P.S.I.T Thane**
-- 📍 Based in **Navi Mumbai** | Open to remote opportunities
+- 📍 Based in **Navi Mumbai** | Open to opportunities
 - 💬 Ask me about **.NET, REST APIs, Azure, SQL Server, or backend architecture**
 - 😄 Pronouns: He/Him
 
